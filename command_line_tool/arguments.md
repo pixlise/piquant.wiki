@@ -1,9 +1,4 @@
----
-id: arguments
-title: Command Line Arguments
----
-
- The sub-command determines the rest of the argument list and how it is interpreted. The preceding sections give the expected argument list for each sub-command. An error results if the argument list does not match what is expected for the sub-command.
+The sub-command determines the rest of the argument list and how it is interpreted. The preceding sections give the expected argument list for each sub-command. An error results if the argument list does not match what is expected for the sub-command.
 
 All file arguments are full path. The system file open is used so its rules apply for file paths. See the section on file formats for a description of each type of file.
 
