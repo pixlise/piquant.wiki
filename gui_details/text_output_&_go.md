@@ -1,9 +1,4 @@
----
-id: text_output_&_go
-title: Text Output and the GO! Button
----
-
- Text output is displayed in the text output box at the bottom of the main window. For some actions this is the main information displayed, and for some it is ancillary information and the main output is the plot. The text box is scrollable and editable, although the details of how to edit may vary depending on the operating system.
+Text output is displayed in the text output box at the bottom of the main window. For some actions this is the main information displayed, and for some it is ancillary information and the main output is the plot. The text box is scrollable and editable, although the details of how to edit may vary depending on the operating system.
 
 If a log file is specified, the content of this window is appended to the log file.
 

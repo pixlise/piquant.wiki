@@ -1,9 +1,4 @@
----
-id: spectroscopy
-title: X-ray Spectroscopy
----
-
- PIXL is part of the Mars 2020 payload and is a micro-focus X-ray fluorescence (XRF) spectrometer for fine-scale measurements of elemental distribution in rocks and soils. PIXL has an arm-mounted sensor head, body-mounted electronics, and a rover deck-mounted calibration / reference target.
+PIXL is part of the Mars 2020 payload and is a micro-focus X-ray fluorescence (XRF) spectrometer for fine-scale measurements of elemental distribution in rocks and soils. PIXL has an arm-mounted sensor head, body-mounted electronics, and a rover deck-mounted calibration / reference target.
 
 In XRF spectroscopy, X-rays hit a target surface, causing the target to fluoresce. The characteristic energies and number of emitted fluorescent X-rays are determined by the target’s elemental composition. Semiconductor detector electronics count the emitted X-rays and sort the counts by energy into histograms to produce a spectrum. This process occurs through the following steps. Upon striking the detector, an X-ray photon produces a number of electrons proportional to the photon energy. Readout electronics convert this charge into a voltage pulse and measure the height of the pulse. A digital pulse processor counts the number of pulses of a specific pulse height. The result is a histogram of X-ray counts vs. X-ray pulse height. This histogram is calibrated using a material with a few known peaks to convert the histogram to a spectrum of X-ray counts vs. X-ray energy. Detector temperature and the temperature-dependent resistance of the cable between the sensor head and the body-mounted electronics may affect this calibration. To facilitate energy calibration and determining its dependence on temperature (and any other variables) the calibration process can be mostly automated.
 

@@ -1,9 +1,4 @@
----
-id: spectrum
-title: Spectrum Files
----
-
- ## MSA Format
+## MSA Format
 
 This format is identical to the new MSA configuration files. The number of data points must be correct for the spectrum data. The spectrum data is read until the specified number of points has been read. If an end of file or the end of data marker are found before all of the points are read an error results. Many of the configuration keywords are usually omitted from the spectrum files but all of the required keywords from the relevant ISO standard must be present.
 

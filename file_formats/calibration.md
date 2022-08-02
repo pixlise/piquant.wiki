@@ -1,9 +1,4 @@
----
-id: calibration
-title: Calibration Files
----
-
- ## Old Text Calibration File (.txt)
+## Old Text Calibration File (.txt)
 
 This file contained only the atomic numbers of elements for which ECFs were calculated from standards and the actual ECF values.
 

@@ -1,9 +1,4 @@
----
-id: config
-title: Configuration Files
----
-
- The configuration files describe an individual instrument and contain all the information for the physics-based fundamental parameters model. This information is described in Section 6. Note that the information in this file must be accurate to get reliable calculations or quantification.
+The configuration files describe an individual instrument and contain all the information for the physics-based fundamental parameters model. This information is described in Section 6. Note that the information in this file must be accurate to get reliable calculations or quantification.
 
 Configuration files are generally identical to the spectrum files with the same file extension but with zero number of spectrum data points. Several of the keywords in the ISO standards that these file formats are based on are required in the standard. These keywords are included in the configuration files even though they are not relevant to the configuration but only to the spectrum data. A spectrum can be included in a configuration file but will be ignored.
 

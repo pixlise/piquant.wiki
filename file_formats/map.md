@@ -1,9 +1,4 @@
----
-id: map
-title: Map Files
----
-
- The map file is a comma-separated-values file with the location of each spectrum and the percents of each element in columns, with each spectrum on a separate line. The location information is precisely as read from the spectrum data file. The first line is a title from the spectrum file or the first spectrum file name. The second line is a list of the column headings including the element symbols for any element percent columns. The final columns may contain some diagnostic information, such as the goodness-of-fit parameter (reduced chi squared), to help distinguish any poorly-quantified spectra. This is an example of a simple map file produced by PIQUANT.
+The map file is a comma-separated-values file with the location of each spectrum and the percents of each element in columns, with each spectrum on a separate line. The location information is precisely as read from the spectrum data file. The first line is a title from the spectrum file or the first spectrum file name. The second line is a list of the column headings including the element symbols for any element percent columns. The final columns may contain some diagnostic information, such as the goodness-of-fit parameter (reduced chi squared), to help distinguish any poorly-quantified spectra. This is an example of a simple map file produced by PIQUANT.
 
 10-7-16-1 Fresh Surface X, Y, Z, Ca, Ti, Mn, Fe, Co, chisq
 0.0000, 0.0000, -3.3500, 5.3299, 0.0225, 0.0401, 0.3760, 0.0376, 0.22

@@ -1,9 +1,4 @@
----
-id: standards_input
-title: Standards Input Files
----
-
- ## Old Text Standards Input File (.txt)
+## Old Text Standards Input File (.txt)
 
 This was an ad-hoc format that contained only the essential information for processing measured spectra from standard materials and producing element calibration factors. It contained just the spectrum file name and the percents of elements present in the standard. Each standard had a separate complete entry and the format was not very flexible. It is in the process of being replaced by a commas-separated-value format with much more information.
 

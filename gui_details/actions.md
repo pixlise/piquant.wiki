@@ -1,9 +1,4 @@
----
-id: actions
-title: Actions
----
-
- The action buttons at the top of the interface allow the user to choose which step in the analysis process is to be performed. Each action corresponds to a radio button, where only one button can be selected at a time.
+The action buttons at the top of the interface allow the user to choose which step in the analysis process is to be performed. Each action corresponds to a radio button, where only one button can be selected at a time.
 
 Each action button performs a particular step in the spectrum analysis process. In the following subsections details are given: what the step accomplishes, the inputs needed, and how to choose the inputs. The complete list of inputs is always displayed in the GUI but the ones that are not needed for the chosen action are grayed out and are not active. None are active when the GUI first appears and will remain that way until an action is chosen. Once an action is chosen, the active inputs must be given a value before the Go! button is pressed.
 

@@ -1,9 +1,4 @@
----
-id: plot
-title: Plot Files
----
-
- The plot file is a comma-separated-values file. The first line is the title of the plot. The second line contains the headers for each column. These headers will be used in the legend for the plot. The remaining lines have the energy (or channel number) in the first column and the energy-dependent spectrum information in subsequent columns. The number of columns is determined automatically and the spectrum data runs to the end of the file. This is an example of a plot file with most of the spectrum data removed. In the plot file, each component of the spectrum fit has the background added to it for better visual overlay with the measured spectrum.
+The plot file is a comma-separated-values file. The first line is the title of the plot. The second line contains the headers for each column. These headers will be used in the legend for the plot. The remaining lines have the energy (or channel number) in the first column and the energy-dependent spectrum information in subsequent columns. The number of columns is determined automatically and the spectrum data runs to the end of the file. This is an example of a plot file with most of the spectrum data removed. In the plot file, each component of the spectrum fit has the background added to it for better visual overlay with the measured spectrum.
 
 PIQUANT X-ray Spectrum Energy (keV), meas, calc, bkg, sigma, residual, Fe_K, Ca_K, Na_K, Rh_L_inc
 3.60761, 57576, 55720.1, 1292.67, 239.954, 1855.94, 1292.67, 55720.1, 1292.67, 1292.67

@@ -1,9 +1,4 @@
----
-id: gui-step_by_step
-title: GUI Step-by-Step
----
-
- Following these steps allows a user to perform the basic analysis of an XRF spectrum and produce quantitative elemental abundances.
+Following these steps allows a user to perform the basic analysis of an XRF spectrum and produce quantitative elemental abundances.
 
 1. Double click on the file PIQUANT_GUI.exe
 1. In a few seconds the main windo will appear

@@ -1,9 +1,4 @@
----
-id: gui
-title: The PIQUANT GUI
----
-
- The PIQUANT GUI consists of a main window that has all the input information and a plot window for displaying the spectrum information output by the calculations. The plot window is not visible until a plot is produced.E
+The PIQUANT GUI consists of a main window that has all the input information and a plot window for displaying the spectrum information output by the calculations. The plot window is not visible until a plot is produced.E
 
 The main window has three sections: the action buttons at the top, input file names and the element fit control list in the center, and the output text box and Go! button at the bottom. Each of these is described in a subsection that follows.
 
