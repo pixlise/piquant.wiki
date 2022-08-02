@@ -1,3 +1,8 @@
+---
+id: main
+title: PIQUANT 
+---
+
 ![PIQUANT Logo](../../static/img/piquant/piquant_logo_resized.PNG)
 
 **Piquant** ![PIQUANT Phonetic Symbol](../../static/img/piquant/piquant-phonetic.png)
@@ -8,4 +13,3 @@
 ## The Science 
 
 & chris can add info here 
-

@@ -1,4 +1,9 @@
-Each of the actions described in the GUI sections has a corresponding sub-command in the command line tool. The GUI sections have a more complete description of how each sub-command works and what the arguments mean, especially the element fit control list.
+---
+id: sub_commands
+title: Sub-Commands
+---
+
+ Each of the actions described in the GUI sections has a corresponding sub-command in the command line tool. The GUI sections have a more complete description of how each sub-command works and what the arguments mean, especially the element fit control list.
 
 Only the first three letters of the sub-command need to be entered except for calculate, which needs four letters. The sub-commands are not case sensitive. The full word can be entered but only the first three or four letters are checked. The sub-command cannot contain any blanks.
 
